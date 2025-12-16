@@ -1,0 +1,29 @@
+@charset "UTF-8";
+/* このCSSファイルはUTF-8（日本語OK）で書かれています、という宣言 */
+
+
+.item{
+    background:  #0bd;
+    color: #fff;
+    padding: 10px;
+  }
+  .container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr ;
+    gap: 10px;
+    grid-template-rows: 200px 50px ;
+  }
+
+ .wrap {
+  display: flex;
+  justify-content: center; /* 横方向中央 */
+
+}
+
+p {
+  background-color: #aef;
+  padding: 2rem;  /* 内側余白 */
+  margin: 1rem;   /* 外側余白 */
+  width: 300px;
+  text-align: center;
+}
