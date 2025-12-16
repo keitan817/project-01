@@ -3,42 +3,22 @@
 <head>
   <meta charset="UTF-8">
   <!-- 文字化け防止。日本語を正しく表示するための指定 -->
-
-  <title>猫の実態</title>
-  <!-- ブラウザのタブに出るタイトル -->
-
-  <meta name="description" content="猫の好きなもの。日々の生活をご紹介">
-  <!-- 検索結果などで概要として使われることがある説明文 -->
-
-  <link rel="stylesheet" href="css/style.css">
-  <!-- CSSファイルを読み込む（見た目は style.css 側で決める） -->
+ <link rel="stylesheet" href="style.css">
+ <link rel="stylesheet" href="https://unpkg.com/ress.min.css"
 </head>
+ 
+  <div class="container">
+    <div class="item">item1</div>
+    <div class="item">item2</div>
+    <div class="item">item3</div>
+    <div class="item">item4</div>
+    <div class="item">item5</div>
+    <div class="item">item6</div>
+  </div>
 
-<body>
-  <h1>猫の1日</h1>
-  <!--ページの一番大きい見出し（通常1ページに1つが基本） -->
+  
+<div class="wrap">
+  <p>明日の天気は晴れになるでしょうか？</p>
+  <p>きっと雨になるでしょう</p>
+</div>
 
-  <p class="nevr">
-    ひたすら寝ています。<br>
-    泣かなくなったら不安にはなりますが<br>
-    気にすることはありません
-  </p>
-  <!-- 段落。class="nevr" はCSSでこの段落だけ見た目を変えるための目印 -->
-  <!--  <br> は改行。文章の途中で行を変えたい時に使う -->
-
-  <p class="good">毎日とても元気です</p>
-  <!-- これも段落。class="good" で別デザインにできる -->
-
-  <p>
-    この操作は<strong>元に戻せません</strong>。
-  </p>
-  <!-- strong は「重要」を意味する強調（太字に見えることが多い） -->
-  <!-- 見た目の色などはCSSで strong に指定すると変えられる -->
-
-  <div>今日は何もありません</div>
-  <!-- div は「意味は特にない箱」。レイアウトやグルーピングに使う -->
-
-  <h2>全てを大きく</h2>
-  <!-- h2 は h1 の下の階層の見出し -->
-</body>
-</html>
